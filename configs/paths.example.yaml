@@ -1,0 +1,16 @@
+# Copy this file to paths.yaml and adjust the local paths before running experiments.
+
+data:
+  fintabnet_c_root: data/FinTabNet.c
+  image_dir: data/FinTabNet.c/images
+  annotation_dir: data/FinTabNet.c/annotations
+
+models:
+  tatr_v1_1_fin: models/table-transformer-structure-recognition-v1.1-fin
+  tatr_pubtables1m: models/table-transformer-structure-recognition-pubtables1m
+  tatr_pubtables1m_hfbackbone: models/table-transformer-structure-recognition-pubtables1m-hfbackbone
+  slanet_plus: models/slanet_plus
+
+outputs:
+  experiments_dir: experiments
+  figures_dir: figures

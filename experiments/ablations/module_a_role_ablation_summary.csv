@@ -1,0 +1,5 @@
+Method,Feature Set,Text Features,Position Features,Geometry Features,Accuracy,Macro-F1,Weighted-F1,Best Epoch,Run Dir
+Text only DL,text,yes,no,no,0.9818456883509834,0.9759473417231214,0.9821477113531731,19,experiments\module_a\runs\20260601_011357_text
+Text + Position DL,text_position,yes,yes,no,0.9863842662632375,0.981226588261384,0.9862742367600226,7,experiments\module_a\runs\20260601_011526_text_position
+Text + Geometry DL,text_geometry,yes,no,yes,0.9788199697428139,0.9784426413532793,0.978904170048219,13,experiments\module_a\runs\20260601_011608_text_geometry
+Full A DL,full,yes,yes,yes,0.9848714069591528,0.9815231818355205,0.9849360406021064,12,experiments\module_a\runs\20260601_011659_full

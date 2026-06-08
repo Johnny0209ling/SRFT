@@ -1,0 +1,2 @@
+Header Precision,Header Recall,Header F1,Header TP,Header FP,Header FN,Colspan Accuracy,Colspan Evaluated Cells,Spanning Precision,Spanning Recall,Spanning F1,Spanning TP,Spanning FP,Spanning FN,Spanning Colspan Accuracy,Matched Spanning Cells
+1.0,1.0,1.0,512,0,0,1.0,512,0.9195402298850575,0.9195402298850575,0.9195402298850575,80,7,7,1.0,80

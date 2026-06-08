@@ -1,0 +1,8 @@
+Method,Cell Precision,Cell Recall,Cell F1,Mean IoU,Row Pair Precision,Row Pair Recall,Row Pair F1,Column Pair Precision,Column Pair Recall,Column Pair F1,GT Cells,Pred Cells,Matched Cells
+TATR baseline hard subset,0.703883,0.948487,0.808081,0.826033,1.0,1.0,1.0,1.0,1.0,1.0,1223,1648,1160
+TATR + MSF-B hard subset,0.789658,0.923957,0.851545,0.821512,1.0,1.0,1.0,1.0,1.0,1.0,1223,1431,1130
+baseline hard subset,0.703883,0.948487,0.808081,0.826033,1.0,1.0,1.0,1.0,1.0,1.0,1223,1648,1160
+cleaning_only hard subset,0.715608,0.948487,0.815752,0.824932,1.0,1.0,1.0,1.0,1.0,1.0,1223,1621,1160
+full_MSF_B hard subset,0.789658,0.923957,0.851545,0.821512,1.0,1.0,1.0,1.0,1.0,1.0,1223,1431,1130
+multiscale_nms hard subset,0.789658,0.923957,0.851545,0.815676,1.0,1.0,1.0,1.0,1.0,1.0,1223,1431,1130
+multiscale_wbf hard subset,0.789658,0.923957,0.851545,0.821512,1.0,1.0,1.0,1.0,1.0,1.0,1223,1431,1130

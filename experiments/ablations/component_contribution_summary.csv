@@ -1,0 +1,6 @@
+Experiment,Method,A,B,C,Cell Precision,Cell Recall,Cell F1,Mean IoU,Role Macro-F1,Spanning Precision,Spanning F1,Main conclusion
+Overall structure,TATR baseline,no,no,no,0.859770,0.979378,0.915685,0.891072,,,,Strong row/column baseline but lower cell precision due to redundant candidates.
+Overall structure,TATR + B / TATR + A+B+C cell grid,yes in ABC,yes,yes in ABC,0.907754,0.969558,0.937638,0.891440,0.981523,0.930233,0.924855,B drives cell-level gains; A adds semantic roles; C improves spanning candidate quality.
+A ablation,Full A DL,yes,no,no,,,,,0.981523,,,Full text+position+geometry model gives best class-balanced role classification.
+B ablation,Full MSF-B,no,yes,no,0.907754,0.969558,0.937638,0.891440,,,,Multi-scale fusion improves precision/F1 with small recall trade-off.
+C comparison,Strength-preserving semantic re-ranking,yes,input,yes,,,,,,0.930233,0.924855,C preserves header baseline and improves spanning precision/F1 without hurting recall.

@@ -1,0 +1,43 @@
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local IDE / Codex workspace files
+.codex/
+.vscode/
+.idea/
+configs/paths.yaml
+
+# Datasets and model weights are not tracked in git.
+data/*
+!data/README.md
+models/*
+!models/README.md
+
+# Large experiment artifacts
+logs/
+experiments/**/*.json
+experiments/**/*.jsonl
+experiments/**/runs/
+experiments/**/full_outputs/
+experiments/**/small*_outputs/
+experiments/**/small_images/
+
+# Model and archive formats
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Keep only curated paper figures in the repository.
+figures/**
+!figures/
+!figures/paper_selected/
+!figures/paper_selected/**

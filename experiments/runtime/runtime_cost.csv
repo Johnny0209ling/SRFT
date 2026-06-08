@@ -1,0 +1,4 @@
+Method,TATR inference count,Relative cost,Cell Precision,Cell F1,Mean IoU,Effect
+TATR baseline,1,1.0,0.85977,0.915685,0.891076,fast baseline
+Cleaning only,1,1.0,0.866493,0.919484,0.89065,lightweight precision gain
+MSF-B,3,3.0,0.907754,0.937638,0.89144,"higher Precision/F1, higher offline cost"
